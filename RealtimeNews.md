@@ -11,6 +11,6 @@ and showing it in the application throw a RecyclerView
 
 i also created a Collapsing Toolbar to give the app good appearance
 
-http://imgur.com/a/2p07c
+![](http://www7.0zz0.com/2016/11/12/13/184258974.jpg)
 
-http://imgur.com/a/HLJ2m
+![](http://www7.0zz0.com/2016/11/12/13/217000493.jpg)
