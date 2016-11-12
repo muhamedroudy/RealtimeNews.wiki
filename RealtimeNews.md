@@ -6,10 +6,10 @@ the app gets json data from https://newsapi.org/v1/articles?source=techcrunch&ap
 
 and show it in the application throw a RecyclerView
 
-![](http://imgur.com/a/SFADf)
+http://imgur.com/a/SFADf
 
 i also created a Collapsing Toolbar to give the app good appearance
 
-![](http://imgur.com/a/2p07c)
+http://imgur.com/a/2p07c
 
-![](http://imgur.com/a/HLJ2m)
+http://imgur.com/a/HLJ2m
